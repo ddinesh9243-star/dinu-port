@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dinesh | Ultra Premium Digital Marketing Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:linear-gradient(#00e0ff,#7b61ff);
+border-radius:20px;
+}
+
+/* BACKGROUND EFFECT */
+
+.bg-blur{
+position:fixed;
+width:700px;
+height:700px;
+background:linear-gradient(135deg,#00e0ff,#7b61ff);
+filter:blur(180px);
+opacity:0.12;
+top:-250px;
+right:-200px;
+z-index:-1;
+animation:move 8s infinite alternate ease-in-out;
+}
+
+@keyframes move{
+from{
+transform:translateY(0px);
+}
+to{
+transform:translateY(80px);
+}
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+right:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(18px);
+background:rgba(5,8,22,0.75);
+border-bottom:1px solid rgba(255,255,255,0.06);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-family:'Syne',sans-serif;
+font-weight:800;
+}
+
+.logo span{
+background:linear-gradient(135deg,#00e0ff,#7b61ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#b6bfd6;
+transition:0.3s;
+font-size:15px;
+}
+
+nav ul li a:hover{
+color:white;
+}
+
+.nav-btn{
+text-decoration:none;
+padding:14px 28px;
+border-radius:50px;
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+color:white;
+font-weight:600;
+box-shadow:0 0 20px rgba(0,224,255,0.4);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:140px 8% 100px;
+position:relative;
+}
+
+.hero-content{
+max-width:850px;
+text-align:center;
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero-badge{
+display:inline-block;
+padding:12px 22px;
+border-radius:50px;
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.08);
+color:#00e0ff;
+font-size:14px;
+margin-bottom:28px;
+}
+
+.hero h1{
+font-size:85px;
+line-height:1.05;
+font-family:'Syne',sans-serif;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+background:linear-gradient(135deg,#00e0ff,#7b61ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:19px;
+line-height:1.9;
+color:#b6bfd6;
+max-width:700px;
+margin:auto;
+margin-bottom:40px;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.primary-btn{
+padding:17px 35px;
+border-radius:60px;
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+box-shadow:0 0 30px rgba(0,224,255,0.35);
+}
+
+.primary-btn:hover{
+transform:translateY(-4px);
+}
+
+.secondary-btn{
+padding:17px 35px;
+border-radius:60px;
+border:1px solid rgba(255,255,255,0.08);
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.secondary-btn:hover{
+background:rgba(255,255,255,0.05);
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:80px;
+margin-top:70px;
+flex-wrap:wrap;
+}
+
+.stat h2{
+font-size:45px;
+font-family:'Syne',sans-serif;
+background:linear-gradient(135deg,#00e0ff,#7b61ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.stat p{
+margin-top:10px;
+color:#b6bfd6;
+}
+
+/* SECTION */
+
+section{
+padding:110px 8%;
+}
+
+.section-title{
+font-size:55px;
+font-family:'Syne',sans-serif;
+text-align:center;
+margin-bottom:18px;
+}
+
+.section-sub{
+text-align:center;
+max-width:750px;
+margin:auto;
+line-height:1.9;
+color:#b6bfd6;
+margin-bottom:70px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about-img{
+height:520px;
+border-radius:35px;
+background:url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000&q=80') center/cover;
+position:relative;
+overflow:hidden;
+}
+
+.about-img::after{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(to top,rgba(0,0,0,0.4),transparent);
+}
+
+.about-content h3{
+font-size:42px;
+margin-bottom:25px;
+}
+
+.about-content p{
+line-height:1.9;
+color:#b6bfd6;
+margin-bottom:20px;
+}
+
+/* SERVICES */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:28px;
+}
+
+.service-card{
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,255,255,0.06);
+padding:40px;
+border-radius:30px;
+transition:0.4s;
+backdrop-filter:blur(12px);
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+border-color:rgba(0,224,255,0.3);
+box-shadow:0 0 35px rgba(0,224,255,0.08);
+}
+
+.service-icon{
+font-size:50px;
+margin-bottom:25px;
+}
+
+.service-card h3{
+font-size:26px;
+margin-bottom:18px;
+}
+
+.service-card p{
+line-height:1.8;
+color:#b6bfd6;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.skill{
+padding:16px 28px;
+border-radius:60px;
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.06);
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.08);
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+}
+
+/* PROJECTS */
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.03);
+border-radius:30px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,0.06);
+transition:0.4s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+}
+
+.project-image{
+height:240px;
+background-size:cover;
+background-position:center;
+}
+
+.project-content{
+padding:30px;
+}
+
+.project-content h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.project-content p{
+line-height:1.8;
+color:#b6bfd6;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:28px;
+}
+
+.testimonial{
+background:rgba(255,255,255,0.03);
+padding:40px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,0.06);
+}
+
+.stars{
+color:gold;
+font-size:20px;
+margin-bottom:20px;
+}
+
+.testimonial p{
+line-height:1.9;
+color:#b6bfd6;
+margin-bottom:22px;
+}
+
+.testimonial h4{
+font-size:18px;
+}
+
+/* CONTACT */
+
+.contact-box{
+padding:80px;
+text-align:center;
+border-radius:40px;
+background:linear-gradient(135deg,rgba(123,97,255,.15),rgba(0,224,255,.12));
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+}
+
+.contact-box h2{
+font-size:60px;
+font-family:'Syne',sans-serif;
+margin-bottom:20px;
+}
+
+.contact-box p{
+max-width:700px;
+margin:auto;
+line-height:1.9;
+color:#b6bfd6;
+margin-bottom:40px;
+}
+
+.contact-links{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.contact-links a{
+padding:16px 28px;
+border-radius:60px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.contact-links a:hover{
+transform:translateY(-5px);
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+}
+
+.contact-links a:hover{
+transform:translateY(-5px);
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+}
+
+/* CONTACT FORM */
+
+.contact-form{
+max-width:700px;
+margin:auto;
+display:grid;
+gap:20px;
+}
+
+.form-group{
+width:100%;
+}
+
+.form-group input,
+.form-group textarea{
+width:100%;
+padding:16px 20px;
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:12px;
+color:white;
+font-family:inherit;
+font-size:15px;
+transition:0.3s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+color:rgba(255,255,255,0.4);
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+outline:none;
+border-color:rgba(0,224,255,0.5);
+background:rgba(255,255,255,0.12);
+}
+
+.submit-btn{
+padding:16px 35px;
+border-radius:60px;
+background:linear-gradient(135deg,#7b61ff,#00e0ff);
+color:white;
+border:none;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 30px rgba(0,224,255,0.35);
+}
+
+.submit-btn:hover{
+transform:translateY(-4px);
+}
+
+.submit-btn:disabled{
+opacity:0.6;
+cursor:not-allowed;
+}
+
+.form-message{
+text-align:center;
+padding:15px;
+border-radius:12px;
+font-weight:600;
+min-height:20px;
+}
+
+.form-message.success{
+background:rgba(34,197,94,0.2);
+color:#86efac;
+border:1px solid rgba(34,197,94,0.3);
+}
+
+.form-message.error{
+background:rgba(239,68,68,0.2);
+color:#fca5a5;
+border:1px solid rgba(239,68,68,0.3);
+}
+
+/* FOOTER */
+
+footer{
+padding:35px;
+text-align:center;
+color:#b6bfd6;
+border-top:1px solid rgba(255,255,255,0.06);
+margin-top:90px;
+}
+
+/* MOBILE */
+
+@media(max-width:950px){
+
+.hero h1{
+font-size:55px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.about-img{
+height:350px;
+}
+
+nav ul{
+display:none;
+}
+
+.section-title{
+font-size:42px;
+}
+
+.contact-box h2{
+font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg-blur"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+Dinesh<span>.</span>
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a href="#contact" class="nav-btn">
+Hire Me
+</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-badge">
+🚀 Premium Digital Marketing Freelancer
+</div>
+
+<h1>
+Building Brands That <span>Dominate Online</span>
+</h1>
+
+<p>
+I help businesses scale with SEO, Meta Ads, Google Ads, branding, content strategy, and high-converting marketing campaigns that generate leads and increase revenue.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="primary-btn">
+View Portfolio
+</a>
+
+<a href="#contact" class="secondary-btn">
+Book Free Consultation
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h2>120+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat">
+<h2>98%</h2>
+<p>Client Satisfaction</p>
+</div>
+
+<div class="stat">
+<h2>5X</h2>
+<p>Business Growth</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<p class="section-sub">
+Creative strategist and digital marketer focused on helping businesses grow their online presence and generate real results.
+</p>
+
+<div class="about">
+
+<div class="about-img"></div>
+
+<div class="about-content">
+
+<h3>
+Hi, I'm Dinesh 👋
+</h3>
+
+<p>
+I specialize in SEO, social media marketing, Google Ads, Meta Ads, content strategy, branding, and lead generation.
+</p>
+
+<p>
+My mission is simple — help businesses attract more customers, improve online visibility, and increase revenue through smart digital marketing strategies.
+</p>
+
+<p>
+I combine creativity with analytics to build marketing campaigns that actually convert.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">
+My Services
+</h2>
+
+<p class="section-sub">
+High-impact marketing solutions designed for startups, brands, and growing businesses.
+</p>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<div class="service-icon">
+📈
+</div>
+
+<h3>
+SEO Optimization
+</h3>
+
+<p>
+Improve Google rankings, drive organic traffic, and grow your online visibility.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="service-icon">
+🎯
+</div>
+
+<h3>
+Paid Advertising
+</h3>
+
+<p>
+High-converting Google Ads and Meta Ads campaigns that generate quality leads.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="service-icon">
+📱
+</div>
+
+<h3>
+Social Media Marketing
+</h3>
+
+<p>
+Build strong brand presence and engagement across Instagram, Facebook, and LinkedIn.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="service-icon">
+✍️
+</div>
+
+<h3>
+Content Strategy
+</h3>
+
+<p>
+Create content that attracts customers, builds trust, and improves conversions.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section>
+
+<h2 class="section-title">
+Skills & Expertise
+</h2>
+
+<div class="skills">
+
+<div class="skill">SEO</div>
+<div class="skill">Google Ads</div>
+<div class="skill">Meta Ads</div>
+<div class="skill">Instagram Growth</div>
+<div class="skill">Facebook Marketing</div>
+<div class="skill">Content Marketing</div>
+<div class="skill">Branding</div>
+<div class="skill">Lead Generation</div>
+<div class="skill">Analytics</div>
+<div class="skill">Marketing Strategy</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">
+Featured Projects
+</h2>
+
+<p class="section-sub">
+Real marketing campaigns and business growth strategies that delivered measurable results.
+</p>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&q=80')"></div>
+
+<div class="project-content">
+
+<h3>
+E-Commerce Growth
+</h3>
+
+<p>
+Increased sales by 120% using SEO, Facebook Ads, and conversion optimization strategies.
+</p>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1557838923-2985c318be48?w=1000&q=80')"></div>
+
+<div class="project-content">
+
+<h3>
+Instagram Branding
+</h3>
+
+<p>
+Scaled a business page from 2K to 50K followers using viral content and growth strategies.
+</p>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=1000&q=80')"></div>
+
+<div class="project-content">
+
+<h3>
+Lead Generation Campaign
+</h3>
+
+<p>
+Generated high-quality business leads with targeted Google Ads and optimized funnels.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+<h2 class="section-title">
+Client Testimonials
+</h2>
+
+<div class="testimonials">
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Dinesh transformed our online marketing completely. We saw incredible traffic and lead growth within weeks."
+</p>
+
+<h4>
+— Arun Kumar
+</h4>
+
+</div>
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Very professional and creative marketer. Our Instagram growth exploded after working with him."
+</p>
+
+<h4>
+— Priya S
+</h4>
+
+</div>
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Excellent communication and high-quality work. Highly recommended for business growth."
+</p>
+
+<h4>
+— Karthik R
+</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="contact-box">
+
+<h2>
+Let's Grow Your Business 🚀
+</h2>
+
+<p>
+Need a digital marketer who can increase your leads, sales, and online presence? Let's work together and build something powerful.
+</p>
+
+<form id="contactForm" class="contact-form">
+
+<div class="form-group">
+<input type="text" id="name" name="name" placeholder="Your Name" required>
+</div>
+
+<div class="form-group">
+<input type="email" id="email" name="email" placeholder="Your Email" required>
+</div>
+
+<div class="form-group">
+<input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+</div>
+
+<div class="form-group">
+<textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+</div>
+
+<button type="submit" class="submit-btn">Send Message</button>
+
+<div id="formMessage" class="form-message"></div>
+
+</form>
+
+<div class="contact-links" style="margin-top:40px;">
+
+<a href="mailto:d.dinesh12974@gmail.com">
+📧 Email Me
+</a>
+
+<a href="https://wa.me/917824004667">
+📱 WhatsApp
+</a>
+
+<a href="https://instagram.com">
+📸 Instagram
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Dinesh | Premium Digital Marketing Portfolio
+
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  
+  const name = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  const message = document.getElementById('message').value;
+  const formMessage = document.getElementById('formMessage');
+  const submitBtn = document.querySelector('.submit-btn');
+  
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+  formMessage.textContent = '';
+  
+  try {
+    const response = await fetch('/api/contact', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ name, email, phone, message })
+    });
+    
+    const data = await response.json();
+    
+    if (response.ok) {
+      formMessage.className = 'form-message success';
+      formMessage.textContent = '✓ Message sent successfully! I\'ll contact you soon.';
+      document.getElementById('contactForm').reset();
+    } else {
+      formMessage.className = 'form-message error';
+      formMessage.textContent = '✗ Error: ' + data.message;
+    }
+  } catch (error) {
+    formMessage.className = 'form-message error';
+    formMessage.textContent = '✗ Network error. Please try again.';
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send Message';
+  }
+});
+</script>
+
+</body>
+</html>

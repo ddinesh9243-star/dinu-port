@@ -1,0 +1,22 @@
+{
+  "name": "dinesh-portfolio",
+  "version": "1.0.0",
+  "description": "Premium Digital Marketing Portfolio with Contact Form",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server-test.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["portfolio", "marketing", "contact-form"],
+  "author": "Dinesh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "nodemailer": "^6.9.7",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2"
+  }
+}
